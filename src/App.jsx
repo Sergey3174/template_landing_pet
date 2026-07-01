@@ -250,7 +250,7 @@ function App() {
                 <>
                   <div
                     key={`${item}-${index}`}
-                    className="mx-auto relative flex items-center lg:justify-center gap-2"
+                    className="relative flex items-center lg:justify-center gap-2"
                   >
                     <ImagePlaceholder className="h-20 w-18 shrink-0" />
                     <div>
@@ -264,7 +264,7 @@ function App() {
                       <span className="hidden lg:block text-xl font-semibold text-[#163b7a]">
                         →
                       </span>
-                      <span className="block text-center lg:hidden text-xl font-semibold text-[#163b7a]">
+                      <span className="block pl-7.5 lg:hidden text-xl font-semibold text-[#163b7a]">
                         ↓
                       </span>
                     </>
